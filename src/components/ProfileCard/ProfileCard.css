@@ -1,0 +1,56 @@
+/* ===== ProfileCard Styles ===== */
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: transform var(--transition-normal);
+}
+
+.profile-card:hover {
+  transform: scale(1.08);
+}
+
+.profile-card__avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid transparent;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  overflow: hidden;
+}
+
+.profile-card:hover .profile-card__avatar {
+  border-color: var(--text-white);
+  box-shadow: 0 0 20px rgba(255,255,255,0.15);
+}
+
+.profile-card__emoji {
+  font-size: 3rem;
+}
+
+.profile-card__name {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.profile-card:hover .profile-card__name {
+  color: var(--text-white);
+}
+
+@media (max-width: 480px) {
+  .profile-card__avatar {
+    width: 90px;
+    height: 90px;
+  }
+  .profile-card__emoji {
+    font-size: 2.2rem;
+  }
+}
